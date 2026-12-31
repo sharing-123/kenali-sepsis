@@ -1,0 +1,54 @@
+kode,rumah_sakit,kelompok_unit,benar_pretest,nilai_pretest,benar_postest,nilai_postest
+R01,RSUD Pandan,Selain ruangan,19,95,,100
+R02,RSUD FL Tobing,Ruangan,16,80,17,85
+R03,RSUD Pandan,Ruangan,15,75,17,85
+R04,RSUD FL Tobing,Ruangan,16,80,20,100
+R05,RSUD Pandan,Selain ruangan,17,85,20,100
+R06,RSUD Pandan,Selain ruangan,19,95,20,100
+R07,RSUD FL Tobing,Ruangan,15,75,20,100
+R08,RSUD Pandan,Selain ruangan,15,75,15,75
+R09,RSUD Pandan,Ruangan,15,75,12,60
+R10,RSUD Pandan,Selain ruangan,15,75,16,80
+R11,RSUD Pandan,Ruangan,13,65,19,95
+R12,RSUD Pandan,Ruangan,18,90,19,95
+R13,RSUD Pandan,Selain ruangan,17,85,19,95
+R14,RSUD Pandan,Ruangan,19,95,18,90
+R15,RSUD Pandan,Ruangan,18,90,16,80
+R16,RSUD Pandan,Selain ruangan,17,85,20,100
+R17,RSUD FL Tobing,Selain ruangan,17,85,18,90
+R18,RSUD FL Tobing,Selain ruangan,17,85,19,95
+R19,RSUD FL Tobing,Ruangan,18,90,19,95
+R20,RSUD Pandan,Selain ruangan,11,55,15,75
+R21,RSUD Pandan,Ruangan,18,90,18,90
+R22,RSUD FL Tobing,Selain ruangan,19,95,19,95
+R23,RSUD Pandan,Ruangan,16,80,20,100
+R24,RSUD FL Tobing,Selain ruangan,19,95,20,100
+R25,RSUD Pandan,Ruangan,19,95,18,90
+R26,RSUD Pandan,Selain ruangan,17,85,15,75
+R27,RSUD Pandan,Selain ruangan,17,85,19,95
+R28,RSUD Pandan,Ruangan,19,95,17,85
+R29,RSUD FL Tobing,Ruangan,19,95,20,100
+R30,RSUD Pandan,Ruangan,13,65,20,100
+R31,RSUD Pandan,Ruangan,18,90,15,75
+R32,RSUD Pandan,Selain ruangan,17,85,18,90
+R33,RSUD Pandan,Selain ruangan,18,90,19,95
+R34,RSUD Pandan,Selain ruangan,20,100,19,95
+R35,RSUD Pandan,Selain ruangan,19,95,17,85
+R36,RSUD Pandan,Selain ruangan,20,100,19,95
+R37,RSUD Pandan,Selain ruangan,17,85,18,90
+R38,RSUD Pandan,Selain ruangan,18,90,19,95
+R39,RSUD FL Tobing,Selain ruangan,18,90,18,90
+R40,RSUD Pandan,Ruangan,15,75,18,90
+R41,RSUD Pandan,Ruangan,17,85,19,95
+R42,RSUD Pandan,Ruangan,19,95,17,85
+R43,RSUD Pandan,Selain ruangan,7,35,16,80
+R44,RSUD Pandan,Ruangan,14,70,20,100
+R45,RSUD Pandan,Ruangan,15,75,20,100
+R46,RSUD Pandan,Selain ruangan,19,95,20,100
+R47,RSUD Pandan,Selain ruangan,12,60,15,75
+R48,RSUD Pandan,Ruangan,18,90,18,90
+R49,RSUD Pandan,Selain ruangan,13,65,19,95
+R50,RSUD Pandan,Ruangan,18,90,19,95
+R51,RSUD Pandan,Ruangan,18,90,20,100
+R52,RSUD Pandan,Selain ruangan,20,100,19,95
+R53,RSUD Pandan,Selain ruangan,14,70,18,90
